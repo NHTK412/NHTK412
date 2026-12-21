@@ -1,7 +1,8 @@
 <div align="center">
 
   <!-- Header Wave Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:3B82F6&height=170&section=header&text=Nguyen%20Huu%20Tuan%20Khang&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20Ho%20Chi%20Minh%20City&descAlignY=60&descSize=15" width="100%" />
+  <!-- Header Wave Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:3B82F6&height=170&section=header&text=Nguyen%20Huu%20Tuan%20Khang&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=Ho%20Chi%20Minh%20City&descAlignY=60&descSize=15" width="100%" />
 
   <!-- Dynamic Typing Effect -->
   <a href="https://git.io/typing-svg">
