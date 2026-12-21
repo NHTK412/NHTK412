@@ -53,7 +53,7 @@
 - **Frontend & Mobile:** React, Vite, TailwindCSS, Ant Design, Flutter, HTML5/CSS3
 - **Databases:** PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch
 - **DevOps & Testing:** Docker, Kubernetes, Nginx, GitHub Actions, Playwright
-- **Tools & Platforms:** Git, Apache Kafka, WebSocket / Socket.IO, MinIO (S3), Firebase, LiveKit, Swagger/OpenAPI, Postman, Jira, Solidity, n8n, AI Agent
+- **Tools & Platforms:** Git, Apache Kafka, WebSocket / Socket.IO, MinIO (S3), Firebase, LiveKit, Swagger/OpenAPI, Postman, Jira, Solidity, n8n, AI Agent, LLM API Integration
 
 ---
 
