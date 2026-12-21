@@ -38,10 +38,11 @@
 
 ### Technical Skills
 
+
 <div align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,java,dart,py,php,cpp,spring,nestjs,nodejs,express,fastapi,laravel&theme=dark" alt="Languages & Backend" />
   <br />
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,postgres,mysql,mongodb,redis,kafka,docker,kubernetes,nginx,githubactions,firebase,postman,git&theme=dark" alt="Frontend, DB & DevOps" />
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,postgres,mysql,mongodb,redis,kafka,docker,kubernetes,nginx,githubactions,firebase,git&perline=15&theme=dark" alt="Frontend, DB & DevOps" />
 </div>
 
 <br />
