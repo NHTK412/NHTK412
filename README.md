@@ -1,15 +1,27 @@
 <div align="center">
 
+  <!-- Header Wave Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:3B82F6&height=170&section=header&text=Nguyen%20Huu%20Tuan%20Khang&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20Ho%20Chi%20Minh%20City&descAlignY=60&descSize=15" width="100%" />
+
   <!-- Dynamic Typing Effect -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Nguyen+Huu+Tuan+Khang;Software+Developer;Spring+Boot+%7C+NestJS+%7C+FastAPI+%7C+Laravel;React+%7C+Flutter+%7C+Docker+%7C+Kubernetes" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=620&lines=Software+Developer;Spring+Boot+%7C+NestJS+%7C+FastAPI+%7C+Laravel;React+%7C+Flutter+%7C+Docker+%7C+Kubernetes" alt="Typing SVG" />
   </a>
 
+  <!-- Social & Portfolio Badges -->
   <p>
-    <a href="https://kira-portfolio-chi.vercel.app/" target="_blank">Portfolio</a> |
-    <a href="https://www.linkedin.com/in/nguy%E1%BB%85n-h%E1%BB%AFu-tu%E1%BA%A5n-khang-1a9250324" target="_blank">LinkedIn</a> |
-    <a href="https://github.com/NHTK412" target="_blank">GitHub</a> |
-    <a href="mailto:nguyenhuutuankhang412@gmail.com">Email</a>
+    <a href="https://kira-portfolio-chi.vercel.app/" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="https://www.linkedin.com/in/nguy%E1%BB%85n-h%E1%BB%AFu-tu%E1%BA%A5n-khang-1a9250324" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-1E293B?style=for-the-badge&logo=linkedin&logoColor=3B82F6" alt="LinkedIn" />
+    </a>
+    <a href="https://github.com/NHTK412" target="_blank">
+      <img src="https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+    <a href="mailto:nguyenhuutuankhang412@gmail.com">
+      <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=3B82F6" alt="Email" />
+    </a>
   </p>
 
 </div>
@@ -26,6 +38,14 @@
 
 ### Technical Skills
 
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,java,dart,py,php,cpp,spring,nestjs,nodejs,express,fastapi,laravel&theme=dark" alt="Languages & Backend" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,postgres,mysql,mongodb,redis,kafka,docker,kubernetes,nginx,githubactions,firebase,postman,git&theme=dark" alt="Frontend, DB & DevOps" />
+</div>
+
+<br />
+
 - **Languages:** TypeScript, JavaScript, Java, Dart, Python, PHP, C++
 - **Backend:** Spring Boot, NestJS, Node.js, Express.js, FastAPI, Laravel
 - **Frontend & Mobile:** React, Vite, TailwindCSS, Ant Design, Flutter, HTML5/CSS3
@@ -39,10 +59,10 @@
 
 | Project | Tech Stack | Key Work & Links |
 | :--- | :--- | :--- |
-| **Project Nexus**<br>*(10/2026 – 12/2026)* | Spring Boot, FastAPI, React, PostgreSQL, Redis, Kafka, Elasticsearch, Docker, Kubernetes | • Built REST APIs for product catalog, checkout, and order management.<br>• Added WebSocket support for live auction bidding and user notifications.<br>• Integrated Gemini AI for product recommendations, shopping assistant, and 3D model generation.<br>• [Live Demo](https://nexus-project.work.gd/) \| [Video Demo](https://youtu.be/tPxdWxUl11U) \| `Private Repo` |
-| **VNTravel — Hotel Booking**<br>*(08/2026 – 12/2026)* | Spring Boot, React, Flutter, MySQL, Redis, MinIO (S3), VNPAY, Docker, Nginx | • Prevented double-booking using MySQL row-level locking (`FOR UPDATE SKIP LOCKED`), 15-min room holds, and ShedLock.<br>• Integrated VNPAY (HMAC-SHA512 + idempotent IPN) and a double-entry Wallet Ledger.<br>• Built 3-role web portals (Admin, Manager, Reception) and a Flutter customer app with offline QR check-in.<br>• [GitHub](https://github.com/NHTK412/hotel-booking.git) \| [Live Demo](https://vntravel.work.gd/) \| [Video Demo](https://youtu.be/0U7YNw39EvQ) |
-| **LoveSync — Couple App**<br>*(06/2026 – 08/2026)* | NestJS, Flutter, MongoDB, Redis, Socket.IO, LiveKit, MinIO (S3), Gemini AI | • Built NestJS APIs with MongoDB Replica Set transactions and Redis caching/OTP rate limiting.<br>• Implemented E2EE chat (RSA-2048 + AES-256-GCM) via Socket.IO and lock-screen WebRTC calls via LiveKit + FCM.<br>• Integrated Gemini AI (OpenAI-compatible) for compatibility scoring and icebreakers.<br>• [GitHub Org](https://github.com/LoveSync-App) \| [APK Releases](https://github.com/LoveSync-App/LoveSync-Mobile/releases) \| [Video Demo](https://youtu.be/Bhsl2mH1RvI) |
-| **Clothes Shop — Fashion E-Commerce**<br>*(05/2026 – 06/2026)* | Laravel, PHP, React, Ant Design, TailwindCSS, MySQL, VNPAY, GHN API, Docker | • Built customer storefront and Admin portal with Light/Dark mode and variant filtering.<br>• Developed Laravel REST APIs for multi-variant inventory, cart, vouchers, and scheduled promotions.<br>• Integrated JWT + Google OAuth2, VNPAY checkout/refunds, and GHN shipping webhooks.<br>• [Backend](https://github.com/NHTK412/Clothes_Shop_Web) \| [Frontend](https://github.com/NHTK412/Clothes_Shop_Web_FE) |
+| **Project Nexus**<br>*(10/2026 – 12/2026)* | Spring Boot, FastAPI, React, PostgreSQL, Redis, Kafka, Elasticsearch, Docker, Kubernetes | • Built REST APIs for product catalog, checkout, and order management.<br>• Added WebSocket support for live auction bidding and user notifications.<br>• Integrated Gemini AI for product recommendations, shopping assistant, and 3D model generation.<br><br>[![Live](https://img.shields.io/badge/Live-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://nexus-project.work.gd/) [![Demo](https://img.shields.io/badge/Demo-1E293B?style=flat-square&logo=youtube&logoColor=EF4444)](https://youtu.be/tPxdWxUl11U) ![Private Repo](https://img.shields.io/badge/Private_Repo-334155?style=flat-square) |
+| **VNTravel — Hotel Booking**<br>*(08/2026 – 12/2026)* | Spring Boot, React, Flutter, MySQL, Redis, MinIO (S3), VNPAY, Docker, Nginx | • Prevented double-booking using MySQL row-level locking (`FOR UPDATE SKIP LOCKED`), 15-min room holds, and ShedLock.<br>• Integrated VNPAY (HMAC-SHA512 + idempotent IPN) and a double-entry Wallet Ledger.<br>• Built 3-role web portals (Admin, Manager, Reception) and a Flutter customer app with offline QR check-in.<br><br>[![GitHub](https://img.shields.io/badge/GitHub-1E293B?style=flat-square&logo=github&logoColor=white)](https://github.com/NHTK412/hotel-booking.git) [![Live](https://img.shields.io/badge/Live-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://vntravel.work.gd/) [![Demo](https://img.shields.io/badge/Demo-1E293B?style=flat-square&logo=youtube&logoColor=EF4444)](https://youtu.be/0U7YNw39EvQ) |
+| **LoveSync — Couple App**<br>*(06/2026 – 08/2026)* | NestJS, Flutter, MongoDB, Redis, Socket.IO, LiveKit, MinIO (S3), Gemini AI | • Built NestJS APIs with MongoDB Replica Set transactions and Redis caching/OTP rate limiting.<br>• Implemented E2EE chat (RSA-2048 + AES-256-GCM) via Socket.IO and lock-screen WebRTC calls via LiveKit + FCM.<br>• Integrated Gemini AI (OpenAI-compatible) for compatibility scoring and icebreakers.<br><br>[![GitHub Org](https://img.shields.io/badge/GitHub_Org-1E293B?style=flat-square&logo=github&logoColor=white)](https://github.com/LoveSync-App) [![APK](https://img.shields.io/badge/APK_Release-2563EB?style=flat-square&logo=android&logoColor=white)](https://github.com/LoveSync-App/LoveSync-Mobile/releases) [![Demo](https://img.shields.io/badge/Demo-1E293B?style=flat-square&logo=youtube&logoColor=EF4444)](https://youtu.be/Bhsl2mH1RvI) |
+| **Clothes Shop — Fashion E-Commerce**<br>*(05/2026 – 06/2026)* | Laravel, PHP, React, Ant Design, TailwindCSS, MySQL, VNPAY, GHN API, Docker | • Built customer storefront and Admin portal with Light/Dark mode and variant filtering.<br>• Developed Laravel REST APIs for multi-variant inventory, cart, vouchers, and scheduled promotions.<br>• Integrated JWT + Google OAuth2, VNPAY checkout/refunds, and GHN shipping webhooks.<br><br>[![Backend](https://img.shields.io/badge/Backend-1E293B?style=flat-square&logo=github&logoColor=white)](https://github.com/NHTK412/Clothes_Shop_Web) [![Frontend](https://img.shields.io/badge/Frontend-1E293B?style=flat-square&logo=github&logoColor=white)](https://github.com/NHTK412/Clothes_Shop_Web_FE) |
 
 ---
 
@@ -67,9 +87,19 @@
 
 ---
 
-### GitHub Statistics
+### GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NHTK412&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NHTK412&layout=compact&theme=tokyonight&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=NHTK412&show_icons=true&theme=tokyonight&title_color=3B82F6&icon_color=3B82F6&hide_border=true&count_private=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NHTK412&layout=compact&theme=tokyonight&title_color=3B82F6&hide_border=true" height="150" />
+  <br />
+  <img src="https://streak-stats.demolab.com/?user=NHTK412&theme=tokyonight&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&hide_border=true" height="150" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NHTK412&bg_color=0d1117&color=94a3b8&line=3b82f6&point=60a5fa&area=true&area_color=1d4ed8&hide_border=true" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:1D4ED8,100:0F172A&height=100&section=footer" width="100%" />
 </div>
